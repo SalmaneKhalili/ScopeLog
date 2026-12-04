@@ -21,7 +21,7 @@
 ---
 ### About
 
-This is a personal project i built for the https://www.boot.dev/lessons/d4dc954b-06cf-4f7b-bc36-fa9936c245ec ,  The idea is to making dealing with logs a bit easier and where it is supposed to be done, in the terminal. the ui is inspired by the Lazygit ui.
+The idea is to making dealing with logs a bit easier and where it is supposed to be done, in the terminal. the ui is inspired by the Lazygit ui.
 
 I had to figure out a lot of things while coding this project including, css, how to reap and spawn subprocesses in python, the code is still not in the best shape i want it to be. but i'll keep working on improvements to see where i can take it. 
 
